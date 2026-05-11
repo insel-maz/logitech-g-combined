@@ -10,6 +10,8 @@ I wrote these Linux Python scripts for the `Logitech G29` to use with the early 
 
 ## Installation
 
+Download the [ZIP file](https://github.com/insel-maz/logitech-g-combined/archive/refs/heads/main.zip) and extract it.
+
 The `app.py` application requires the `pyside6` package.
 
 ## Running
